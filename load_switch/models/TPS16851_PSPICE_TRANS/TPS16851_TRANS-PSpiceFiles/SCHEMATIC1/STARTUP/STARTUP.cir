@@ -1,0 +1,23 @@
+** Profile: "SCHEMATIC1-STARTUP"  [ C:\Users\a0489230\TI Drive\Documents\TPS1685\TPS1685 pspice model\TPS16851_PSPICE_TRANS\tps16851_trans-pspicefiles\schematic1\startup.sim ]
+
+** Creating circuit file "STARTUP.cir"
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries:
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tps16851_trans.lib"
+* From [PSPICE NETLIST] section of C:\SPB_Data\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib"
+.lib "nom.lib"
+
+*Analysis directives:
+.TRAN  0 100ms 0
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 N([N266915])
+.PROBE64 N([N15872474])
+.INC "..\SCHEMATIC1.net"
+
+
+.END

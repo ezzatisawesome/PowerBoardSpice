@@ -1,0 +1,413 @@
+
+**** 03/27/25 10:37:40 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-STARTUP"  [ C:\Users\a0489230\TI Drive\Documents\TPS1685\TPS1685 pspice model\TPS16851_PSPICE_TRANS\tps16851
+
+
+ ****     CIRCUIT DESCRIPTION
+
+
+******************************************************************************
+
+
+
+
+** Creating circuit file "STARTUP.cir" 
+** WARNING: THIS AUTOMATICALLY GENERATED FILE MAY BE OVERWRITTEN BY SUBSEQUENT SIMULATIONS
+
+*Libraries: 
+* Profile Libraries :
+* Local Libraries :
+.LIB "../../../tps16851_trans.lib" 
+* From [PSPICE NETLIST] section of C:\SPB_Data\cdssetup\OrCAD_PSpiceTIPSpice_Install\23.1.0\PSpice.ini file:
+.lib "nom_pspti.lib" 
+.lib "nom.lib" 
+
+*Analysis directives: 
+.TRAN  0 100ms 0 
+.OPTIONS ADVCONV
+.OPTIONS FILEMODELSEARCH
+.PROBE64 V(alias(*)) I(alias(*)) W(alias(*)) D(alias(*)) NOISE(alias(*)) 
+.INC "..\SCHEMATIC1.net" 
+
+
+
+**** INCLUDING SCHEMATIC1.net ****
+* source TPS16851_TRANS
+V_V8         N266915 0  
++PULSE 0 50 1ms 50ms 0.1us 1s 4s
+R_R36         N15837753 N266915  5110K TC=0,0 
+R_R37         0 N15837753  102K TC=0,0 
+R_R14         N266915 N15837791  3740k TC=0,0 
+R_R6         N15868134 N15868185  10k TC=0,0 
+V_V9         N15868134 0 5
+R_R5         N15871538 N15871508  10k TC=0,0 
+V_V2         N15871538 0 5
+R_R4         N15871538 N15871572  10k TC=0,0 
+C_C7         N15871883 0  22n  TC=0,0 
+R_R16         N15872103 0  2.2K TC=0,0 
+R_R34         N15872214 0  845 TC=0,0 
+C_C1         N15872309 0  22n  TC=0,0 
+C_C8         0 N15872474  1u  TC=0,0 
+X_U1         0 0 0 N15871883 N15871572 0 N15872214 N15872103 N15877841
++  N15872309 MODE N15837753 N15871508 N15877580 N15868185 0 N15838099 N15837791
++  N266915 N266915 N266915 N15872474 N15872474 TPS1685_TRANS
+R_R38         N15877580 0  250k TC=0,0 
+R_R39         0 N15877841  40K TC=0,0 
+R_R40         0 N15837791  102K TC=0,0 
+C_C9         0 N15838099  2.2u  TC=0,0 
+R_R41         N15838099 N266915  150 TC=0,0 
+
+**** RESUMING STARTUP.cir ****
+.END
+
+INFO(ORPSIM-15423): Unable to find index file tps16851_trans.ind for library file tps16851_trans.lib.
+
+INFO(ORPSIM-15422): Making new index file tps16851_trans.ind for library file tps16851_trans.lib.
+
+Index has 100 entries from 1 file(s).
+
+**** 03/27/25 10:37:40 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-STARTUP"  [ C:\Users\a0489230\TI Drive\Documents\TPS1685\TPS1685 pspice model\TPS16851_PSPICE_TRANS\tps16851
+
+
+ ****     Diode MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U4_U75.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U1_U5.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U1_U11.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U2_U11.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U2_U159.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U2_U113.D_D1 
+          IS    1.000000E-15 
+           N     .1          
+          RS     .05         
+          TT   10.000000E-12 
+
+
+               X_U1.X_U12354_U11.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U12354_U167.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U12354_U79.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U12354_U166_U6.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+               X_U1.X_U12354_U155.D_D1 
+          IS    1.000000E-15 
+           N     .1          
+          RS     .05         
+          TT   10.000000E-12 
+
+
+               X_U1.X_U12354_U159.d_d1 
+          IS    1.000000E-15 
+           N  100.000000E-06 
+          RS    5.000000E-03 
+          TT   10.000000E-12 
+
+
+**** 03/27/25 10:37:40 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-STARTUP"  [ C:\Users\a0489230\TI Drive\Documents\TPS1685\TPS1685 pspice model\TPS16851_PSPICE_TRANS\tps16851
+
+
+ ****     MOSFET MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               NMOS01          
+               NMOS            
+       LEVEL    1            
+           L  100.000000E-06 
+           W  100.000000E-06 
+         VTO    2            
+          KP     .5555       
+       GAMMA    0            
+         PHI     .6          
+      LAMBDA    1.000000E-03 
+          IS   10.000000E-15 
+          JS    0            
+          PB     .8          
+        PBSW     .8          
+          CJ    0            
+        CJSW    0            
+        CGSO    0            
+        CGDO    0            
+        CGBO    0            
+         TOX    0            
+          XJ    0            
+       UCRIT   10.000000E+03 
+      DIOMOD    1            
+         VFB    0            
+        LETA    0            
+        WETA    0            
+          U0    0            
+        TEMP    0            
+         VDD    5            
+       XPART    0            
+
+
+**** 03/27/25 10:37:40 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-STARTUP"  [ C:\Users\a0489230\TI Drive\Documents\TPS1685\TPS1685 pspice model\TPS16851_PSPICE_TRANS\tps16851
+
+
+ ****     Voltage Controlled Switch MODEL PARAMETERS
+
+
+******************************************************************************
+
+
+
+
+               X_U1.X_U4_S11._U4_S11 
+         RON   90            
+        ROFF    1.000000E+12 
+         VON     .2          
+        VOFF     .8          
+
+
+               X_U1.X_U1_S6._U1_S6 
+         RON    1.000000E+03 
+        ROFF    1.000000E+12 
+         VON    0            
+        VOFF    1            
+
+
+               X_U1.X_U1_S2._U1_S2 
+         RON   10            
+        ROFF    1.000000E+06 
+          VT     .8          
+          VH    0            
+          TD    0            
+
+
+               X_U1.X_U1_U67.S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U2_U53.S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U2_S3._U2_S3 
+         RON   10            
+        ROFF    1.000000E+06 
+          VT     .8          
+          VH    0            
+          TD    0            
+
+
+               X_U1.X_U2_S6._U2_S6 
+         RON   10            
+        ROFF    1.000000E+12 
+         VON     .2          
+        VOFF     .8          
+
+
+               X_U1.X_U2_S2._U2_S2 
+         RON   10            
+        ROFF    1.000000E+12 
+          VT     .8          
+          VH    0            
+          TD    0            
+
+
+               X_U1.X_U2_U13.S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U12354_U53.S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U12354_S14._U12354_S14 
+         RON  523            
+        ROFF    1.000000E+12 
+         VON     .8          
+        VOFF     .2          
+
+
+               X_U1.X_U12354_S6._U12354_S6 
+         RON   15.000000E+03 
+        ROFF    1.000000E+12 
+         VON    0            
+        VOFF    1            
+
+
+               X_U1.X_U12354_S12._U12354_S12 
+         RON    1.000000E-03 
+        ROFF    1.000000E+12 
+         VON    0            
+        VOFF    1            
+
+
+               X_U1.X_U12354_S8._U12354_S8 
+         RON   15.000000E+03 
+        ROFF    1.000000E+12 
+         VON    0            
+        VOFF    1            
+
+
+               X_U1.X_U12354_U166_U17.S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U12354_U166_U8.S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+               X_U1.X_U12354_U166_U15.S1 
+         RON    1            
+        ROFF    1.000000E+09 
+         VON     .75         
+        VOFF     .25         
+
+
+INFO(ORPSIM-16627): The following imported models were detected in the design: X_U1.X_U12354_U11.d_d1(tps16851_trans.lib), X_U1.X_U12354_U155.D_D1(tps16851_trans.lib), X_U1.X_U12354_U159.d_d1(tps16851_trans.lib), X_U1.X_U12354_U166_U6.d_d1(tps16851_trans.lib), X_U1.X_U12354_U167.d_d1(tps16851_trans.lib), X_U1.X_U12354_U79.d_d1(tps16851_trans.lib), X_U1.X_U1_U11.d_d1(tps16851_trans.lib), X_U1.X_U1_U5.d_d1(tps16851_trans.lib), X_U1.X_U2_U11.d_d1(tps16851_trans.lib), X_U1.X_U2_U113.D_D1(tps16851_trans.lib), X_U1.X_U2_U159.d_d1(tps16851_trans.lib), X_U1.X_U4_U75.d_d1(tps16851_trans.lib)
+
+ERROR(ORPSIM-16583): More than one imported model containing transistors or diodes is detected. To simulate this circuit, a minimum of 1 and a maximum of 4 traces are required. Reduce the number of traces and simulate again.
+
+
+ABORTING SIMULATION
+**** 03/27/25 10:37:40 **** PSpice 23.1.0 (30 January 2024) *** ID# 0 ********
+
+ ** Profile: "SCHEMATIC1-STARTUP"  [ C:\Users\a0489230\TI Drive\Documents\TPS1685\TPS1685 pspice model\TPS16851_PSPICE_TRANS\tps16851
+
+
+ ****     JOB STATISTICS SUMMARY
+
+
+******************************************************************************
+
+
+
+Node counts:
+  Top level (NUNODS)                =          17
+  External (NCNODS)                 =         471
+  Total (NUMNOD)                    =         501
+
+Total device count (NUMEL)          =         745
+  Capacitors (C)                    =         192
+  Diodes (D)                        =          30
+  VCVS (E)                          =         203
+  VCCS (G)                          =          30
+  CCVS (H)                          =           2
+  MosFETs (M)                       =           1
+  Resistors (R)                     =         211
+  VSwitches (S)                     =          17
+  Voltage Sources (V)               =          59
+
+Number of subcircuits (X)           =         154
+
+Matrix statistics:
+  Matrix size (NSTOP)               =         765
+  Initial no. elements (NTTAR)      =        1873
+  No. elements w/ fillin (NTTBR)    =        1873
+  No. fillins (IFILL)               =           0
+  No. overflows (NTTOV)             =           0
+  No. LU operations (IOPS)          =           0
+  Percent sparsity (PERSPA)         =      99.680
+
+Analysis statistics:
+  No. total time points (NUMTTP)    =           0
+  No. rejected time points (NUMRTP) =           0
+  No. iterations (NUMNIT)           =           0
+
+Load Threads                        =           1
+
+Runtime statistics:                       Seconds      Iterations
+  Matrix load                       =        0.00
+  Matrix solution                   =        0.00               1
+  Readin                            =        2.25
+  General setup                     =         .81
+  CMI setup                     =        0.00
+  Setup                             =         .03
+  DC sweep                          =        0.00               0
+  Bias point                        =        0.00               0
+  AC and noise                      =        0.00               0
+  Total transient analysis          =        0.00
+  Output                            =        0.00
+  Overhead                          =         .06
+  Total job time (using Solver 1)   =        3.06
+
